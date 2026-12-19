@@ -1,0 +1,55 @@
+U of T
+Quercus
+ACORN
+Crowdmark
+Gradescope
+Piazza
+ASIP
+MAT137
+MAT237
+MAT301
+MAT335
+MAT337
+MAT344
+STA302
+STA314
+STA410
+STA437
+APM462
+LaTeX
+Overleaf
+R Markdown
+theorems.tex
+style.tex
+macros.tex
+\showsolutions
+showsolutions
+\showhints
+\practicetier
+\hint
+diagnostic
+tryit
+total differentiability
+tangent planes
+Intermediate Value Theorem
+Sylow theorem
+convex optimization
+statistical learning theory
+high-dimensional probability
+universality results
+measure theory
+information theory
+Claude Code
+Muse Wonder
+Wispr Flow
+Granola
+Matplotlib
+pandas
+NumPy
+scikit-learn
+GitHub Actions
+daily_tweet.yml
+main.py
+LiteRT
+Gemma
+rpart
